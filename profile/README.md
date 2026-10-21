@@ -24,7 +24,7 @@ In conjunction with the AIAA AVIATION Forum 2028
 
 ## Working Groups (WGs)
 There are two WGs, each studying a unique case, proceeding in parallel:
-* **WG1: Generic Jet-Fighter Weapon Bay Configuration**
+* **WG1: Benchmark Jet-Fighter Weapon Bay Configuration**
   * *Case study*: Generic Jet-Fighter Weapon Bay model
   * *Goal*: Bridging the knowledge gap between basic cavity and airframe-installed weapons bay
   * *Modelling approaches*: URANS / RANS-LES / LBM / WMLES
